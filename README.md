@@ -1,25 +1,26 @@
 # Hi, I'm Naveen Kumar 👋
 
-### 🤖 Aspiring AI/ML Engineer | AI & Data Science Student
+### 🤖 Aspiring AI/ML Engineer | B.Tech Artificial Intelligence & Data Science
 
-🎓 B.Tech Artificial Intelligence & Data Science
+🎓 Artificial Intelligence & Data Science Undergraduate  
 📍 Tamil Nadu, India 🇮🇳
 
-I'm an Artificial Intelligence & Data Science undergraduate passionate about **Machine Learning, Deep Learning, Generative AI, Computer Vision, and MLOps**. I enjoy learning new technologies, building AI-powered applications, and solving real-world problems through hands-on projects.
+I'm an AI & Data Science undergraduate passionate about building intelligent applications using Machine Learning, Deep Learning, and Generative AI.
+
+I enjoy turning concepts into practical projects, experimenting with new technologies, and developing AI-powered solutions to real-world problems.
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 B.Tech student specializing in **Artificial Intelligence & Data Science**
-* 🤖 Building projects in **Machine Learning and Deep Learning**
-* 🐍 Developing AI/ML applications using **Python**
-* 🧠 Exploring **LLMs and Generative AI**
-* 🔎 Learning **RAG, Embeddings, Vector Databases, and LangChain**
-* 👁️ Exploring **Computer Vision and Deep Learning**
-* 🚀 Learning **MLOps, APIs, Docker, and Model Deployment**
-* ⚙️ Interested in building **production-ready AI systems**
-* 🎯 Primary goal: **Become an AI/ML Engineer**
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.
+- 🐍 Working with Python for Machine Learning and AI development.
+- 📊 Interested in Machine Learning, Data Analysis, and Predictive Modeling.
+- 🧠 Exploring Deep Learning and Computer Vision.
+- ✨ Building applications using LLMs and Generative AI.
+- 🔎 Exploring RAG, Embeddings, Vector Databases, and LangChain.
+- 🚀 Developing backend APIs and integrating ML models using FastAPI.
+- 🎯 Aspiring to become an AI/ML Engineer.
 
 ---
 
@@ -27,154 +28,130 @@ I'm an Artificial Intelligence & Data Science undergraduate passionate about **M
 
 ### 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 📊 Data Science & Machine Learning
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=matplotlib\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
 
-**Core ML:**
-Supervised Learning • Regression • Classification • Feature Engineering • Model Evaluation • Cross-Validation • Hyperparameter Tuning • ML Pipelines
-
----
+**Concepts:**  
+Supervised Learning • Regression • Classification • Feature Engineering • Model Evaluation • Cross-Validation • Hyperparameter Tuning
 
 ### 🧠 Deep Learning & Computer Vision
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-* Neural Networks
-* CNN
-* Image Classification
-* Computer Vision
-* Model Training & Evaluation
-
----
+**Exploring:**
+- Neural Networks and CNNs
+- Image Classification
+- Computer Vision
+- Deep Learning Model Training
 
 ### ✨ Generative AI & LLMs
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
 
-**Exploring:**
+**Areas of Interest:**
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Embeddings and Semantic Search
+- Vector Databases
+- Local LLM Integration
 
-* Large Language Models (LLMs)
-* Retrieval-Augmented Generation (RAG)
-* Prompt Engineering
-* Embeddings
-* Vector Databases
-* Document Loading & Chunking
-* Semantic Search
-* LLM Application Development
-* Local LLMs
+### 🚀 Backend & Deployment
 
----
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🚀 Backend, Deployment & MLOps
+- REST API Development
+- ML Model Integration
+- Backend Development
+- Application Deployment
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge\&logo=mlflow\&logoColor=white)
+### 🔧 Developer Tools
 
-* REST APIs
-* Model Serving
-* Model Deployment
-* Experiment Tracking
-* ML Pipelines
-* API Development
-* Dockerized Applications
-* MLOps Fundamentals
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ---
 
-### 🔧 Tools
+## 🚀 Featured Projects
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=white)
+Here are some of the projects I've worked on:
+
+| Project | Description | Technologies |
+|---|---|---|
+| 🏡 House Price Prediction | Predicting house prices using machine learning regression models. | Python, Scikit-learn |
+| 🧠 MindMirror AI | Deep learning-based facial emotion recognition application. | TensorFlow, Keras, OpenCV |
+| 🎓 CampusAI | RAG-based AI assistant designed to answer college-related queries using uploaded documents. | FastAPI, LangChain, FAISS, Ollama |
+| 📈 Sales AI Automation | ML-based lead classification and automated sales email alerts. | Python, XGBoost, FastAPI |
+
+🔗 Explore more projects on my [GitHub profile](https://github.com/naveen-kumar2006).
 
 ---
 
-## 🚀 Current Focus
+## 🎯 Current Focus
 
-```text
-Machine Learning
-       ↓
-Deep Learning
-       ↓
-Generative AI & LLMs
-       ↓
-RAG & Vector Databases
-       ↓
-Computer Vision
-       ↓
-MLOps & Model Deployment
-       ↓
-Production AI Systems
-```
+I'm continuously improving my skills in:
 
-Currently focusing on:
-
-* 📈 Machine Learning
-* 🧠 Deep Learning
-* ✨ Generative AI & LLMs
-* 👁️ Computer Vision
-* 🔎 RAG & Vector Databases
-* 🔗 LangChain
-* 🦙 Ollama
-* ⚙️ MLOps
-* 🐳 Docker
-* 📊 MLflow
-* 🚀 Model Deployment
-* 💻 Data Structures & Algorithms with Python
+- 📊 Machine Learning Fundamentals
+- 🧠 Deep Learning
+- ✨ Generative AI and LLM Applications
+- 🔎 RAG and Vector Databases
+- 🚀 FastAPI and Backend Development
+- ⚙️ Model Deployment and MLOps Fundamentals
+- 💻 Data Structures & Algorithms using Python
 
 ---
 
 ## 🎯 Career Interests
 
-I'm exploring opportunities across the **AI/ML engineering ecosystem**, including:
+My primary interest is **AI/ML Engineering**, particularly in:
 
-* 🤖 **Machine Learning Engineer**
-* 🧠 **AI Engineer**
-* ✨ **Generative AI Engineer**
-* 👁️ **Computer Vision Engineer**
-* 🧪 **Applied AI Engineer**
-* 📊 **Data Scientist**
-* ⚙️ **MLOps Engineer**
-* 🔧 **AI/ML Backend Engineer**
+- Machine Learning Engineering
+- AI Application Development
+- Generative AI Engineering
+- Computer Vision
+- AI/ML Backend Development
 
-My primary career direction is **AI/ML Engineering**, with a focus on building, deploying, and maintaining intelligent applications.
+I aim to build practical AI systems that go beyond experimentation and solve meaningful real-world problems.
 
 ---
 
-## 🌱 Learning Philosophy
+## 🌱 My Learning Philosophy
 
 ```text
 Learn → Experiment → Build → Deploy → Improve
 ```
 
-I believe the best way to learn AI is by combining **fundamentals with hands-on projects** and taking models beyond notebooks into usable applications.
+I believe in strengthening fundamentals, learning through hands-on projects, and continuously improving by building real-world applications.
 
 ---
 
 ## 🌐 Connect With Me
 
-💻 **GitHub**
+💻 **GitHub:**  
 https://github.com/naveen-kumar2006
 
-💼 **LinkedIn**
+💼 **LinkedIn:**  
 https://www.linkedin.com/in/naveen-kumar-t-37a920350/
 
-📧 **Email**
-[naveenkumart775@gmail.com](mailto:naveenkumart775@gmail.com)
+📧 **Email:**  
+naveenkumart775@gmail.com
 
 ---
 
-> **Code • Learn • Build • Deploy • Repeat. 🚀**
+### 💡 Code. Learn. Build. Deploy. Repeat. 🚀
